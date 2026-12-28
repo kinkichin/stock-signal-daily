@@ -40,5 +40,5 @@
 - 阶段：CONFIRMED=确认，EARLY=早期，DC=观察级 D/c（watch），WATCH=观察；“—”表示不满足 Event 入场阶段，不等于没有 Cycle 信号。
 > 严格层数据已更新到信号日 2026-12-24。
 > 网页查验：http://127.0.0.1:8765/v57_demo_signal_2026-12-24.html
-> 公网查验：https://resist-quickly-steering-popular.trycloudflare.com/latest.html
+> 公网查验：https://kinkichin.github.io/stock-signal-daily/latest.html
 > 文件：`work/v57-demo/daily/v57_demo_signal_2026-12-24.md` / `.html` / `.json`
