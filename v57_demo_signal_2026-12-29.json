@@ -1,0 +1,6350 @@
+{
+  "schema_version": 1,
+  "artifact_type": "daily_v57_cycle_event_signal_demo",
+  "demo": true,
+  "not_for_production": true,
+  "policy_version": "v57-pit-cycle-event-demo-v1",
+  "business_date": "2026-12-29",
+  "next_execution_date": null,
+  "decision_time_utc": "2026-12-30T04:23:11.410694+00:00",
+  "signal_orders": [],
+  "cycle_signal_orders": [
+    {
+      "symbol": "NFLX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 63.03",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 6.1,
+        "large_slow": 3.3,
+        "small_fast": -1.5,
+        "small_slow": 10.8,
+        "purple": 62.9,
+        "red": 62.09,
+        "green": 68.98,
+        "purple_angle": 1.6,
+        "red_angle": 3.6,
+        "green_angle": -5.6,
+        "large_altitude": -0.61,
+        "large_prev_peak": -0.05,
+        "small_altitude": 0.75,
+        "small_prev_peak": -0.03,
+        "close": 63.03,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 4,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "STRICT_CANDIDATE",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLC 当日大弦 A/a，close 116.02，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.18%，低点 -0.51%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -7.6° / 慢线 0.1°，close 63.03 / max(紫,红) 63.74"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 63.03
+    },
+    {
+      "symbol": "CAT",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 584.00",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": 4.2,
+        "large_slow": 0.0,
+        "small_fast": 6.8,
+        "small_slow": 10.3,
+        "purple": 575.7,
+        "red": 581.42,
+        "green": 688.12,
+        "purple_angle": 9.4,
+        "red_angle": 0.9,
+        "green_angle": -9.0,
+        "large_altitude": 0.0,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.48,
+        "small_prev_peak": -0.05,
+        "close": 584.0,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.08%，低点 -0.12%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -0.6° / 慢线 1.5°，close 584.00 / max(紫,红) 585.29"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/a，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 584.0
+    },
+    {
+      "symbol": "KLAC",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 139.43",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.4,
+        "large_slow": -0.5,
+        "small_fast": -1.3,
+        "small_slow": 1.4,
+        "purple": 141.56,
+        "red": 144.72,
+        "green": 164.22,
+        "purple_angle": -7.5,
+        "red_angle": -5.8,
+        "green_angle": -6.6,
+        "large_altitude": 0.06,
+        "large_prev_peak": 0.0,
+        "small_altitude": -0.06,
+        "small_prev_peak": -0.01,
+        "close": 139.43,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.device 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.89%，低点 -0.04%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 D/c，快线 0.0° / 慢线 -1.0°，close 139.43 / max(紫,红) 140.09"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/，aa=False，matrix_expanding=False，cdc_turn=False，last3=CDA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 139.43
+    },
+    {
+      "symbol": "BKNG",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 149.19",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "A/d",
+        "small_prev": "B/d",
+        "large_fast": 0.8,
+        "large_slow": 0.7,
+        "small_fast": -3.9,
+        "small_slow": 2.2,
+        "purple": 150.99,
+        "red": 152.15,
+        "green": 164.24,
+        "purple_angle": -15.0,
+        "red_angle": -7.8,
+        "green_angle": -9.6,
+        "large_altitude": -0.06,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.07,
+        "small_prev_peak": -0.06,
+        "close": 149.19,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLY 当日大弦 A/a，close 118.42，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.18%，低点 -0.44%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -4.1° / 慢线 -2.0°，close 149.19 / max(紫,红) 150.67"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 149.19
+    },
+    {
+      "symbol": "BX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 115.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "A/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.8,
+        "large_slow": -0.4,
+        "small_fast": 5.7,
+        "small_slow": 2.3,
+        "purple": 114.56,
+        "red": 115.89,
+        "green": 120.67,
+        "purple_angle": 7.2,
+        "red_angle": -2.1,
+        "green_angle": -4.2,
+        "large_altitude": 0.05,
+        "large_prev_peak": -0.02,
+        "small_altitude": -0.11,
+        "small_prev_peak": 0.38,
+        "close": 115.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.16%，低点 -0.18%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 A/d，快线 2.7° / 慢线 3.1°，close 115.26 / max(紫,红) 114.95"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/a，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 115.26
+    },
+    {
+      "symbol": "TMUS",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "纳指大弦为 D/c（要求非 C）",
+        "大弦为 A/a 或 A/d（实际 A/d）",
+        "大弦快线倾角改善且快线倾角 > 慢线倾角 > 0（实际 12.1° > 6.0°）",
+        "紫线倾角 > 15°、红线倾角 > 0°（实际 29.0° / 15.4°）",
+        "收盘价 > max(紫线, 红线)（实际收盘 171.60，阈值 167.84）",
+        "当日日线阶段 EARLY；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "A/a",
+        "large_prev": "A/d",
+        "small_prev": "A/a",
+        "large_fast": 12.1,
+        "large_slow": 6.0,
+        "small_fast": 14.1,
+        "small_slow": 13.3,
+        "purple": 167.84,
+        "red": 165.55,
+        "green": 170.7,
+        "purple_angle": 29.0,
+        "red_angle": 15.4,
+        "green_angle": 0.6,
+        "large_altitude": -0.73,
+        "large_prev_peak": 0.0,
+        "small_altitude": 0.43,
+        "small_prev_peak": 1.0,
+        "close": 171.6,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "EARLY",
+      "signal_score": 56.5,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLC 当日大弦 A/a，close 116.02，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.73%，低点 -1.05%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.0° / 慢线 4.2°，close 171.60 / max(紫,红) 171.54"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/b，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 171.6
+    },
+    {
+      "symbol": "BA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 160.87",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 3.2,
+        "large_slow": -0.6,
+        "small_fast": 7.2,
+        "small_slow": 7.4,
+        "purple": 160.03,
+        "red": 163.55,
+        "green": 185.44,
+        "purple_angle": 5.2,
+        "red_angle": -5.2,
+        "green_angle": -11.4,
+        "large_altitude": 0.09,
+        "large_prev_peak": 0.71,
+        "small_altitude": -0.44,
+        "small_prev_peak": -0.04,
+        "close": 160.87,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.69%，低点 -0.08%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.6° / 慢线 4.6°，close 160.87 / max(紫,红) 161.03"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/a，aa=True，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 160.87
+    },
+    {
+      "symbol": "ORCL",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 115.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 4.3,
+        "large_slow": 1.5,
+        "small_fast": -1.5,
+        "small_slow": 8.5,
+        "purple": 115.28,
+        "red": 113.68,
+        "green": 131.5,
+        "purple_angle": -0.1,
+        "red_angle": 2.0,
+        "green_angle": -5.1,
+        "large_altitude": -0.14,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.39,
+        "small_prev_peak": -0.01,
+        "close": 115.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLK 当日大弦 D/c，close 166.30，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.48%，低点 -0.56%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -5.2° / 慢线 -2.5°，close 115.26 / max(紫,红) 116.74"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 115.26
+    },
+    {
+      "symbol": "LRCX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 181.22",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.0,
+        "large_slow": -2.2,
+        "small_fast": 2.4,
+        "small_slow": 4.1,
+        "purple": 184.71,
+        "red": 196.84,
+        "green": 245.73,
+        "purple_angle": -8.4,
+        "red_angle": -11.6,
+        "green_angle": -11.7,
+        "large_altitude": 0.31,
+        "large_prev_peak": 0.03,
+        "small_altitude": -0.17,
+        "small_prev_peak": 0.0,
+        "close": 181.22,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.device 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 1.12%，低点 -0.02%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 A/d，快线 1.0° / 慢线 0.8°，close 181.22 / max(紫,红) 182.14"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 181.22
+    },
+    {
+      "symbol": "CEG",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "纳指大弦为 D/c（要求非 C）",
+        "大弦为 A/a 或 A/d（实际 A/d）",
+        "大弦快线倾角改善且快线倾角 > 慢线倾角 > 0（实际 12.4° > 4.2°）",
+        "紫线倾角 > 15°、红线倾角 > 0°（实际 31.8° / 23.0°）",
+        "收盘价 > max(紫线, 红线)（实际收盘 278.82，阈值 270.99）",
+        "当日日线阶段 EARLY；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 12.4,
+        "large_slow": 4.2,
+        "small_fast": 7.4,
+        "small_slow": 16.9,
+        "purple": 270.99,
+        "red": 261.53,
+        "green": 266.74,
+        "purple_angle": 31.8,
+        "red_angle": 23.0,
+        "green_angle": 4.1,
+        "large_altitude": -0.92,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.72,
+        "small_prev_peak": -0.12,
+        "close": 278.82,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "EARLY",
+      "signal_score": 67.2,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLU 当日大弦 A/d，close 43.59，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 2.01%，低点 0.00%，positive=True，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -2.4° / 慢线 -0.6°，close 278.82 / max(紫,红) 278.11"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=DAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 278.82
+    },
+    {
+      "symbol": "FCX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 50.77",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.3,
+        "large_slow": -4.0,
+        "small_fast": 4.7,
+        "small_slow": 7.8,
+        "purple": 50.98,
+        "red": 52.89,
+        "green": 60.27,
+        "purple_angle": -4.0,
+        "red_angle": -12.1,
+        "green_angle": -13.3,
+        "large_altitude": 0.36,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.39,
+        "small_prev_peak": 0.09,
+        "close": 50.77,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.08%，低点 -0.19%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/d，快线 0.0° / 慢线 1.3°，close 50.77 / max(紫,红) 50.99"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 50.77
+    },
+    {
+      "symbol": "BSX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 46.01",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "A/a",
+        "large_fast": 3.8,
+        "large_slow": 4.0,
+        "small_fast": -2.9,
+        "small_slow": 3.6,
+        "purple": 45.94,
+        "red": 45.05,
+        "green": 47.25,
+        "purple_angle": 0.8,
+        "red_angle": 3.3,
+        "green_angle": -1.1,
+        "large_altitude": 3.97,
+        "large_prev_peak": -0.02,
+        "small_altitude": 0.25,
+        "small_prev_peak": 0.23,
+        "close": 46.01,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLV 当日大弦 D/b，close 181.71，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.68%，低点 -0.81%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -12.1° / 慢线 -0.6°，close 46.01 / max(紫,红) 46.40"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 46.01
+    },
+    {
+      "symbol": "NVDA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 140.11",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 2.5,
+        "large_slow": -6.1,
+        "small_fast": 12.1,
+        "small_slow": 15.3,
+        "purple": 138.29,
+        "red": 146.92,
+        "green": 181.86,
+        "purple_angle": 9.6,
+        "red_angle": -11.1,
+        "green_angle": -16.3,
+        "large_altitude": 0.47,
+        "large_prev_peak": 0.35,
+        "small_altitude": -0.7,
+        "small_prev_peak": -0.04,
+        "close": 140.11,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.chip 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.06%，低点 -0.35%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.4° / 慢线 2.7°，close 140.11 / max(紫,红) 140.29"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 140.11
+    },
+    {
+      "symbol": "SCCO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 140.91",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": -0.5,
+        "large_slow": -3.9,
+        "small_fast": 4.1,
+        "small_slow": 6.7,
+        "purple": 142.1,
+        "red": 148.48,
+        "green": 169.12,
+        "purple_angle": -8.9,
+        "red_angle": -17.2,
+        "green_angle": -15.7,
+        "large_altitude": 0.44,
+        "large_prev_peak": 0.03,
+        "small_altitude": -0.39,
+        "small_prev_peak": -0.03,
+        "close": 140.91,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 140.91
+    },
+    {
+      "symbol": "AEM",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 166.67",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "C/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": -1.6,
+        "large_slow": -1.3,
+        "small_fast": -3.6,
+        "small_slow": 0.0,
+        "purple": 169.25,
+        "red": 171.71,
+        "green": 177.74,
+        "purple_angle": -13.9,
+        "red_angle": -8.5,
+        "green_angle": -4.6,
+        "large_altitude": 0.24,
+        "large_prev_peak": 1.0,
+        "small_altitude": 0.0,
+        "small_prev_peak": 0.5,
+        "close": 166.67,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 166.67
+    },
+    {
+      "symbol": "CRH",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 88.07",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "B/d",
+        "small": "D/c",
+        "large_prev": "B/d",
+        "small_prev": "D/c",
+        "large_fast": -0.8,
+        "large_slow": 0.1,
+        "small_fast": 5.5,
+        "small_slow": -1.2,
+        "purple": 88.06,
+        "red": 89.76,
+        "green": 93.37,
+        "purple_angle": 0.2,
+        "red_angle": -6.3,
+        "green_angle": -4.9,
+        "large_altitude": -0.03,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.06,
+        "small_prev_peak": 0.12,
+        "close": 88.07,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 88.07
+    },
+    {
+      "symbol": "RIO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 77.53",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 1.8,
+        "large_slow": -0.8,
+        "small_fast": 2.6,
+        "small_slow": 5.9,
+        "purple": 77.67,
+        "red": 78.85,
+        "green": 86.77,
+        "purple_angle": -2.3,
+        "red_angle": -6.6,
+        "green_angle": -11.2,
+        "large_altitude": 0.11,
+        "large_prev_peak": 0.82,
+        "small_altitude": -0.33,
+        "small_prev_peak": -0.08,
+        "close": 77.53,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 77.53
+    },
+    {
+      "symbol": "KKR",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 93.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 2.2,
+        "large_slow": 0.1,
+        "small_fast": 5.2,
+        "small_slow": 6.5,
+        "purple": 92.47,
+        "red": 92.7,
+        "green": 96.1,
+        "purple_angle": 9.7,
+        "red_angle": 2.1,
+        "green_angle": -2.6,
+        "large_altitude": -0.01,
+        "large_prev_peak": -0.03,
+        "small_altitude": -0.39,
+        "small_prev_peak": 0.14,
+        "close": 93.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.11%，低点 -0.33%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -0.8° / 慢线 2.7°，close 93.26 / max(紫,红) 93.37"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 93.26
+    },
+    {
+      "symbol": "BABA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 81.68",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": -1.0,
+        "large_slow": -1.6,
+        "small_fast": -3.9,
+        "small_slow": 3.2,
+        "purple": 84.1,
+        "red": 87.57,
+        "green": 102.75,
+        "purple_angle": -15.6,
+        "red_angle": -11.9,
+        "green_angle": -10.4,
+        "large_altitude": 0.3,
+        "large_prev_peak": -0.01,
+        "small_altitude": -0.16,
+        "small_prev_peak": -0.06,
+        "close": 81.68,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLY 当日大弦 A/a，close 118.42，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.30%，低点 -0.37%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -2.7° / 慢线 -1.0°，close 81.68 / max(紫,红) 83.20"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 81.68
+    },
+    {
+      "symbol": "GLW",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 105.91",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": 1.2,
+        "large_slow": -0.4,
+        "small_fast": -0.3,
+        "small_slow": 3.1,
+        "purple": 107.32,
+        "red": 110.15,
+        "green": 131.13,
+        "purple_angle": -5.3,
+        "red_angle": -4.9,
+        "green_angle": -7.1,
+        "large_altitude": 0.03,
+        "large_prev_peak": 0.5,
+        "small_altitude": -0.11,
+        "small_prev_peak": -0.01,
+        "close": 105.91,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLK 当日大弦 D/c，close 166.30，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.14%，低点 -0.32%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -1.0° / 慢线 -0.8°，close 105.91 / max(紫,红) 106.60"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 105.91
+    },
+    {
+      "symbol": "APO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日日线评估结果：WATCH",
+        "当日日线阶段 WATCH；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "A/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 3.0,
+        "large_slow": -0.4,
+        "small_fast": 8.6,
+        "small_slow": 7.0,
+        "purple": 115.46,
+        "red": 116.16,
+        "green": 120.28,
+        "purple_angle": 15.5,
+        "red_angle": 2.3,
+        "green_angle": -3.2,
+        "large_altitude": 0.05,
+        "large_prev_peak": -0.04,
+        "small_altitude": -0.34,
+        "small_prev_peak": 0.31,
+        "close": 116.76,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "WATCH",
+      "signal_score": 27.1,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.19%，低点 -0.46%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 1.2° / 慢线 3.3°，close 116.76 / max(紫,红) 116.71"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/a，aa=True，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 116.76
+    }
+  ],
+  "unified_signals": [
+    {
+      "symbol": "NFLX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 63.03",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 6.1,
+        "large_slow": 3.3,
+        "small_fast": -1.5,
+        "small_slow": 10.8,
+        "purple": 62.9,
+        "red": 62.09,
+        "green": 68.98,
+        "purple_angle": 1.6,
+        "red_angle": 3.6,
+        "green_angle": -5.6,
+        "large_altitude": -0.61,
+        "large_prev_peak": -0.05,
+        "small_altitude": 0.75,
+        "small_prev_peak": -0.03,
+        "close": 63.03,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 4,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "STRICT_CANDIDATE",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLC 当日大弦 A/a，close 116.02，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.18%，低点 -0.51%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -7.6° / 慢线 0.1°，close 63.03 / max(紫,红) 63.74"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 63.03,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 6.1° > 慢线倾角 3.3°，紫/红角 1.6°/3.6°。"
+    },
+    {
+      "symbol": "CEG",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "纳指大弦为 D/c（要求非 C）",
+        "大弦为 A/a 或 A/d（实际 A/d）",
+        "大弦快线倾角改善且快线倾角 > 慢线倾角 > 0（实际 12.4° > 4.2°）",
+        "紫线倾角 > 15°、红线倾角 > 0°（实际 31.8° / 23.0°）",
+        "收盘价 > max(紫线, 红线)（实际收盘 278.82，阈值 270.99）",
+        "当日日线阶段 EARLY；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 12.4,
+        "large_slow": 4.2,
+        "small_fast": 7.4,
+        "small_slow": 16.9,
+        "purple": 270.99,
+        "red": 261.53,
+        "green": 266.74,
+        "purple_angle": 31.8,
+        "red_angle": 23.0,
+        "green_angle": 4.1,
+        "large_altitude": -0.92,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.72,
+        "small_prev_peak": -0.12,
+        "close": 278.82,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "EARLY",
+      "signal_score": 67.2,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLU 当日大弦 A/d，close 43.59，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 2.01%，低点 0.00%，positive=True，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -2.4° / 慢线 -0.6°，close 278.82 / max(紫,红) 278.11"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=DAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 278.82,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 EARLY，大弦 A/d，快线倾角 12.4° > 慢线倾角 4.2°，紫/红角 31.8°/23.0°。"
+    },
+    {
+      "symbol": "TMUS",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "纳指大弦为 D/c（要求非 C）",
+        "大弦为 A/a 或 A/d（实际 A/d）",
+        "大弦快线倾角改善且快线倾角 > 慢线倾角 > 0（实际 12.1° > 6.0°）",
+        "紫线倾角 > 15°、红线倾角 > 0°（实际 29.0° / 15.4°）",
+        "收盘价 > max(紫线, 红线)（实际收盘 171.60，阈值 167.84）",
+        "当日日线阶段 EARLY；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "A/a",
+        "large_prev": "A/d",
+        "small_prev": "A/a",
+        "large_fast": 12.1,
+        "large_slow": 6.0,
+        "small_fast": 14.1,
+        "small_slow": 13.3,
+        "purple": 167.84,
+        "red": 165.55,
+        "green": 170.7,
+        "purple_angle": 29.0,
+        "red_angle": 15.4,
+        "green_angle": 0.6,
+        "large_altitude": -0.73,
+        "large_prev_peak": 0.0,
+        "small_altitude": 0.43,
+        "small_prev_peak": 1.0,
+        "close": 171.6,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "EARLY",
+      "signal_score": 56.5,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLC 当日大弦 A/a，close 116.02，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.73%，低点 -1.05%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.0° / 慢线 4.2°，close 171.60 / max(紫,红) 171.54"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/b，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 171.6,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 EARLY，大弦 A/d，快线倾角 12.1° > 慢线倾角 6.0°，紫/红角 29.0°/15.4°。"
+    },
+    {
+      "symbol": "BA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 160.87",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 3.2,
+        "large_slow": -0.6,
+        "small_fast": 7.2,
+        "small_slow": 7.4,
+        "purple": 160.03,
+        "red": 163.55,
+        "green": 185.44,
+        "purple_angle": 5.2,
+        "red_angle": -5.2,
+        "green_angle": -11.4,
+        "large_altitude": 0.09,
+        "large_prev_peak": 0.71,
+        "small_altitude": -0.44,
+        "small_prev_peak": -0.04,
+        "close": 160.87,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.69%，低点 -0.08%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.6° / 慢线 4.6°，close 160.87 / max(紫,红) 161.03"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/a，aa=True，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 160.87,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 3.2° > 慢线倾角 -0.6°，紫/红角 5.2°/-5.2°。"
+    },
+    {
+      "symbol": "BKNG",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 149.19",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "A/d",
+        "small_prev": "B/d",
+        "large_fast": 0.8,
+        "large_slow": 0.7,
+        "small_fast": -3.9,
+        "small_slow": 2.2,
+        "purple": 150.99,
+        "red": 152.15,
+        "green": 164.24,
+        "purple_angle": -15.0,
+        "red_angle": -7.8,
+        "green_angle": -9.6,
+        "large_altitude": -0.06,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.07,
+        "small_prev_peak": -0.06,
+        "close": 149.19,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLY 当日大弦 A/a，close 118.42，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.18%，低点 -0.44%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -4.1° / 慢线 -2.0°，close 149.19 / max(紫,红) 150.67"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 149.19,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 0.8° > 慢线倾角 0.7°，紫/红角 -15.0°/-7.8°。"
+    },
+    {
+      "symbol": "BSX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 46.01",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "A/a",
+        "large_fast": 3.8,
+        "large_slow": 4.0,
+        "small_fast": -2.9,
+        "small_slow": 3.6,
+        "purple": 45.94,
+        "red": 45.05,
+        "green": 47.25,
+        "purple_angle": 0.8,
+        "red_angle": 3.3,
+        "green_angle": -1.1,
+        "large_altitude": 3.97,
+        "large_prev_peak": -0.02,
+        "small_altitude": 0.25,
+        "small_prev_peak": 0.23,
+        "close": 46.01,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLV 当日大弦 D/b，close 181.71，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.68%，低点 -0.81%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -12.1° / 慢线 -0.6°，close 46.01 / max(紫,红) 46.40"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 46.01,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 3.8° > 慢线倾角 4.0°，紫/红角 0.8°/3.3°。"
+    },
+    {
+      "symbol": "BX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 115.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "A/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.8,
+        "large_slow": -0.4,
+        "small_fast": 5.7,
+        "small_slow": 2.3,
+        "purple": 114.56,
+        "red": 115.89,
+        "green": 120.67,
+        "purple_angle": 7.2,
+        "red_angle": -2.1,
+        "green_angle": -4.2,
+        "large_altitude": 0.05,
+        "large_prev_peak": -0.02,
+        "small_altitude": -0.11,
+        "small_prev_peak": 0.38,
+        "close": 115.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.16%，低点 -0.18%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 A/d，快线 2.7° / 慢线 3.1°，close 115.26 / max(紫,红) 114.95"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/a，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 115.26,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 0.8° > 慢线倾角 -0.4°，紫/红角 7.2°/-2.1°。"
+    },
+    {
+      "symbol": "CAT",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 584.00",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": 4.2,
+        "large_slow": 0.0,
+        "small_fast": 6.8,
+        "small_slow": 10.3,
+        "purple": 575.7,
+        "red": 581.42,
+        "green": 688.12,
+        "purple_angle": 9.4,
+        "red_angle": 0.9,
+        "green_angle": -9.0,
+        "large_altitude": 0.0,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.48,
+        "small_prev_peak": -0.05,
+        "close": 584.0,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.08%，低点 -0.12%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -0.6° / 慢线 1.5°，close 584.00 / max(紫,红) 585.29"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/a，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 584.0,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 4.2° > 慢线倾角 0.0°，紫/红角 9.4°/0.9°。"
+    },
+    {
+      "symbol": "FCX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 50.77",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.3,
+        "large_slow": -4.0,
+        "small_fast": 4.7,
+        "small_slow": 7.8,
+        "purple": 50.98,
+        "red": 52.89,
+        "green": 60.27,
+        "purple_angle": -4.0,
+        "red_angle": -12.1,
+        "green_angle": -13.3,
+        "large_altitude": 0.36,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.39,
+        "small_prev_peak": 0.09,
+        "close": 50.77,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.08%，低点 -0.19%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/d，快线 0.0° / 慢线 1.3°，close 50.77 / max(紫,红) 50.99"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 50.77,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 0.3° > 慢线倾角 -4.0°，紫/红角 -4.0°/-12.1°。"
+    },
+    {
+      "symbol": "KLAC",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 139.43",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.4,
+        "large_slow": -0.5,
+        "small_fast": -1.3,
+        "small_slow": 1.4,
+        "purple": 141.56,
+        "red": 144.72,
+        "green": 164.22,
+        "purple_angle": -7.5,
+        "red_angle": -5.8,
+        "green_angle": -6.6,
+        "large_altitude": 0.06,
+        "large_prev_peak": 0.0,
+        "small_altitude": -0.06,
+        "small_prev_peak": -0.01,
+        "close": 139.43,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.device 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.89%，低点 -0.04%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 D/c，快线 0.0° / 慢线 -1.0°，close 139.43 / max(紫,红) 140.09"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/，aa=False，matrix_expanding=False，cdc_turn=False，last3=CDA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 139.43,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 0.4° > 慢线倾角 -0.5°，紫/红角 -7.5°/-5.8°。"
+    },
+    {
+      "symbol": "LRCX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 181.22",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.0,
+        "large_slow": -2.2,
+        "small_fast": 2.4,
+        "small_slow": 4.1,
+        "purple": 184.71,
+        "red": 196.84,
+        "green": 245.73,
+        "purple_angle": -8.4,
+        "red_angle": -11.6,
+        "green_angle": -11.7,
+        "large_altitude": 0.31,
+        "large_prev_peak": 0.03,
+        "small_altitude": -0.17,
+        "small_prev_peak": 0.0,
+        "close": 181.22,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.device 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 1.12%，低点 -0.02%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 A/d，快线 1.0° / 慢线 0.8°，close 181.22 / max(紫,红) 182.14"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 181.22,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 0.0° > 慢线倾角 -2.2°，紫/红角 -8.4°/-11.6°。"
+    },
+    {
+      "symbol": "ORCL",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 115.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 4.3,
+        "large_slow": 1.5,
+        "small_fast": -1.5,
+        "small_slow": 8.5,
+        "purple": 115.28,
+        "red": 113.68,
+        "green": 131.5,
+        "purple_angle": -0.1,
+        "red_angle": 2.0,
+        "green_angle": -5.1,
+        "large_altitude": -0.14,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.39,
+        "small_prev_peak": -0.01,
+        "close": 115.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLK 当日大弦 D/c，close 166.30，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.48%，低点 -0.56%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -5.2° / 慢线 -2.5°，close 115.26 / max(紫,红) 116.74"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 115.26,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 4.3° > 慢线倾角 1.5°，紫/红角 -0.1°/2.0°。"
+    },
+    {
+      "symbol": "APO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日日线评估结果：WATCH",
+        "当日日线阶段 WATCH；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "A/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 3.0,
+        "large_slow": -0.4,
+        "small_fast": 8.6,
+        "small_slow": 7.0,
+        "purple": 115.46,
+        "red": 116.16,
+        "green": 120.28,
+        "purple_angle": 15.5,
+        "red_angle": 2.3,
+        "green_angle": -3.2,
+        "large_altitude": 0.05,
+        "large_prev_peak": -0.04,
+        "small_altitude": -0.34,
+        "small_prev_peak": 0.31,
+        "close": 116.76,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "WATCH",
+      "signal_score": 27.1,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.19%，低点 -0.46%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 1.2° / 慢线 3.3°，close 116.76 / max(紫,红) 116.71"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/a，aa=True，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 116.76,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 WATCH，大弦 D/c，快线倾角 3.0° > 慢线倾角 -0.4°，紫/红角 15.5°/2.3°。"
+    },
+    {
+      "symbol": "AEM",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 166.67",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "C/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": -1.6,
+        "large_slow": -1.3,
+        "small_fast": -3.6,
+        "small_slow": 0.0,
+        "purple": 169.25,
+        "red": 171.71,
+        "green": 177.74,
+        "purple_angle": -13.9,
+        "red_angle": -8.5,
+        "green_angle": -4.6,
+        "large_altitude": 0.24,
+        "large_prev_peak": 1.0,
+        "small_altitude": 0.0,
+        "small_prev_peak": 0.5,
+        "close": 166.67,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 166.67,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 C/c，快线倾角 -1.6° > 慢线倾角 -1.3°，紫/红角 -13.9°/-8.5°。"
+    },
+    {
+      "symbol": "BABA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 81.68",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": -1.0,
+        "large_slow": -1.6,
+        "small_fast": -3.9,
+        "small_slow": 3.2,
+        "purple": 84.1,
+        "red": 87.57,
+        "green": 102.75,
+        "purple_angle": -15.6,
+        "red_angle": -11.9,
+        "green_angle": -10.4,
+        "large_altitude": 0.3,
+        "large_prev_peak": -0.01,
+        "small_altitude": -0.16,
+        "small_prev_peak": -0.06,
+        "close": 81.68,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLY 当日大弦 A/a，close 118.42，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.30%，低点 -0.37%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -2.7° / 慢线 -1.0°，close 81.68 / max(紫,红) 83.20"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 81.68,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 -1.0° > 慢线倾角 -1.6°，紫/红角 -15.6°/-11.9°。"
+    },
+    {
+      "symbol": "CRH",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 88.07",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "B/d",
+        "small": "D/c",
+        "large_prev": "B/d",
+        "small_prev": "D/c",
+        "large_fast": -0.8,
+        "large_slow": 0.1,
+        "small_fast": 5.5,
+        "small_slow": -1.2,
+        "purple": 88.06,
+        "red": 89.76,
+        "green": 93.37,
+        "purple_angle": 0.2,
+        "red_angle": -6.3,
+        "green_angle": -4.9,
+        "large_altitude": -0.03,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.06,
+        "small_prev_peak": 0.12,
+        "close": 88.07,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 88.07,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 B/d，快线倾角 -0.8° > 慢线倾角 0.1°，紫/红角 0.2°/-6.3°。"
+    },
+    {
+      "symbol": "GLW",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 105.91",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": 1.2,
+        "large_slow": -0.4,
+        "small_fast": -0.3,
+        "small_slow": 3.1,
+        "purple": 107.32,
+        "red": 110.15,
+        "green": 131.13,
+        "purple_angle": -5.3,
+        "red_angle": -4.9,
+        "green_angle": -7.1,
+        "large_altitude": 0.03,
+        "large_prev_peak": 0.5,
+        "small_altitude": -0.11,
+        "small_prev_peak": -0.01,
+        "close": 105.91,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLK 当日大弦 D/c，close 166.30，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.14%，低点 -0.32%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -1.0° / 慢线 -0.8°，close 105.91 / max(紫,红) 106.60"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 105.91,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 1.2° > 慢线倾角 -0.4°，紫/红角 -5.3°/-4.9°。"
+    },
+    {
+      "symbol": "KKR",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 93.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 2.2,
+        "large_slow": 0.1,
+        "small_fast": 5.2,
+        "small_slow": 6.5,
+        "purple": 92.47,
+        "red": 92.7,
+        "green": 96.1,
+        "purple_angle": 9.7,
+        "red_angle": 2.1,
+        "green_angle": -2.6,
+        "large_altitude": -0.01,
+        "large_prev_peak": -0.03,
+        "small_altitude": -0.39,
+        "small_prev_peak": 0.14,
+        "close": 93.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.11%，低点 -0.33%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -0.8° / 慢线 2.7°，close 93.26 / max(紫,红) 93.37"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 93.26,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 2.2° > 慢线倾角 0.1°，紫/红角 9.7°/2.1°。"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 140.11",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 2.5,
+        "large_slow": -6.1,
+        "small_fast": 12.1,
+        "small_slow": 15.3,
+        "purple": 138.29,
+        "red": 146.92,
+        "green": 181.86,
+        "purple_angle": 9.6,
+        "red_angle": -11.1,
+        "green_angle": -16.3,
+        "large_altitude": 0.47,
+        "large_prev_peak": 0.35,
+        "small_altitude": -0.7,
+        "small_prev_peak": -0.04,
+        "close": 140.11,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.chip 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.06%，低点 -0.35%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.4° / 慢线 2.7°，close 140.11 / max(紫,红) 140.29"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 140.11,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 2.5° > 慢线倾角 -6.1°，紫/红角 9.6°/-11.1°。"
+    },
+    {
+      "symbol": "RIO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 77.53",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 1.8,
+        "large_slow": -0.8,
+        "small_fast": 2.6,
+        "small_slow": 5.9,
+        "purple": 77.67,
+        "red": 78.85,
+        "green": 86.77,
+        "purple_angle": -2.3,
+        "red_angle": -6.6,
+        "green_angle": -11.2,
+        "large_altitude": 0.11,
+        "large_prev_peak": 0.82,
+        "small_altitude": -0.33,
+        "small_prev_peak": -0.08,
+        "close": 77.53,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 77.53,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 1.8° > 慢线倾角 -0.8°，紫/红角 -2.3°/-6.6°。"
+    },
+    {
+      "symbol": "SCCO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 140.91",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": -0.5,
+        "large_slow": -3.9,
+        "small_fast": 4.1,
+        "small_slow": 6.7,
+        "purple": 142.1,
+        "red": 148.48,
+        "green": 169.12,
+        "purple_angle": -8.9,
+        "red_angle": -17.2,
+        "green_angle": -15.7,
+        "large_altitude": 0.44,
+        "large_prev_peak": 0.03,
+        "small_altitude": -0.39,
+        "small_prev_peak": -0.03,
+        "close": 140.91,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 140.91,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 -0.5° > 慢线倾角 -3.9°，紫/红角 -8.9°/-17.2°。"
+    }
+  ],
+  "buy_signals": [],
+  "sell_signals": [],
+  "observe_signals": [
+    {
+      "symbol": "NFLX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 63.03",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 6.1,
+        "large_slow": 3.3,
+        "small_fast": -1.5,
+        "small_slow": 10.8,
+        "purple": 62.9,
+        "red": 62.09,
+        "green": 68.98,
+        "purple_angle": 1.6,
+        "red_angle": 3.6,
+        "green_angle": -5.6,
+        "large_altitude": -0.61,
+        "large_prev_peak": -0.05,
+        "small_altitude": 0.75,
+        "small_prev_peak": -0.03,
+        "close": 63.03,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 4,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "STRICT_CANDIDATE",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLC 当日大弦 A/a，close 116.02，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.18%，低点 -0.51%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -7.6° / 慢线 0.1°，close 63.03 / max(紫,红) 63.74"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 63.03,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 6.1° > 慢线倾角 3.3°，紫/红角 1.6°/3.6°。"
+    },
+    {
+      "symbol": "CEG",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "纳指大弦为 D/c（要求非 C）",
+        "大弦为 A/a 或 A/d（实际 A/d）",
+        "大弦快线倾角改善且快线倾角 > 慢线倾角 > 0（实际 12.4° > 4.2°）",
+        "紫线倾角 > 15°、红线倾角 > 0°（实际 31.8° / 23.0°）",
+        "收盘价 > max(紫线, 红线)（实际收盘 278.82，阈值 270.99）",
+        "当日日线阶段 EARLY；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 12.4,
+        "large_slow": 4.2,
+        "small_fast": 7.4,
+        "small_slow": 16.9,
+        "purple": 270.99,
+        "red": 261.53,
+        "green": 266.74,
+        "purple_angle": 31.8,
+        "red_angle": 23.0,
+        "green_angle": 4.1,
+        "large_altitude": -0.92,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.72,
+        "small_prev_peak": -0.12,
+        "close": 278.82,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "EARLY",
+      "signal_score": 67.2,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLU 当日大弦 A/d，close 43.59，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 2.01%，低点 0.00%，positive=True，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -2.4° / 慢线 -0.6°，close 278.82 / max(紫,红) 278.11"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=DAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 278.82,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 EARLY，大弦 A/d，快线倾角 12.4° > 慢线倾角 4.2°，紫/红角 31.8°/23.0°。"
+    },
+    {
+      "symbol": "TMUS",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "纳指大弦为 D/c（要求非 C）",
+        "大弦为 A/a 或 A/d（实际 A/d）",
+        "大弦快线倾角改善且快线倾角 > 慢线倾角 > 0（实际 12.1° > 6.0°）",
+        "紫线倾角 > 15°、红线倾角 > 0°（实际 29.0° / 15.4°）",
+        "收盘价 > max(紫线, 红线)（实际收盘 171.60，阈值 167.84）",
+        "当日日线阶段 EARLY；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "A/a",
+        "large_prev": "A/d",
+        "small_prev": "A/a",
+        "large_fast": 12.1,
+        "large_slow": 6.0,
+        "small_fast": 14.1,
+        "small_slow": 13.3,
+        "purple": 167.84,
+        "red": 165.55,
+        "green": 170.7,
+        "purple_angle": 29.0,
+        "red_angle": 15.4,
+        "green_angle": 0.6,
+        "large_altitude": -0.73,
+        "large_prev_peak": 0.0,
+        "small_altitude": 0.43,
+        "small_prev_peak": 1.0,
+        "close": 171.6,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "EARLY",
+      "signal_score": 56.5,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLC 当日大弦 A/a，close 116.02，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.73%，低点 -1.05%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.0° / 慢线 4.2°，close 171.60 / max(紫,红) 171.54"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/b，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 171.6,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 EARLY，大弦 A/d，快线倾角 12.1° > 慢线倾角 6.0°，紫/红角 29.0°/15.4°。"
+    },
+    {
+      "symbol": "BA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 160.87",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 3.2,
+        "large_slow": -0.6,
+        "small_fast": 7.2,
+        "small_slow": 7.4,
+        "purple": 160.03,
+        "red": 163.55,
+        "green": 185.44,
+        "purple_angle": 5.2,
+        "red_angle": -5.2,
+        "green_angle": -11.4,
+        "large_altitude": 0.09,
+        "large_prev_peak": 0.71,
+        "small_altitude": -0.44,
+        "small_prev_peak": -0.04,
+        "close": 160.87,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.69%，低点 -0.08%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.6° / 慢线 4.6°，close 160.87 / max(紫,红) 161.03"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/a，aa=True，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 160.87,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 3.2° > 慢线倾角 -0.6°，紫/红角 5.2°/-5.2°。"
+    },
+    {
+      "symbol": "BKNG",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 149.19",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "A/d",
+        "small_prev": "B/d",
+        "large_fast": 0.8,
+        "large_slow": 0.7,
+        "small_fast": -3.9,
+        "small_slow": 2.2,
+        "purple": 150.99,
+        "red": 152.15,
+        "green": 164.24,
+        "purple_angle": -15.0,
+        "red_angle": -7.8,
+        "green_angle": -9.6,
+        "large_altitude": -0.06,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.07,
+        "small_prev_peak": -0.06,
+        "close": 149.19,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLY 当日大弦 A/a，close 118.42，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.18%，低点 -0.44%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -4.1° / 慢线 -2.0°，close 149.19 / max(紫,红) 150.67"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 149.19,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 0.8° > 慢线倾角 0.7°，紫/红角 -15.0°/-7.8°。"
+    },
+    {
+      "symbol": "BSX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 46.01",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "A/a",
+        "large_fast": 3.8,
+        "large_slow": 4.0,
+        "small_fast": -2.9,
+        "small_slow": 3.6,
+        "purple": 45.94,
+        "red": 45.05,
+        "green": 47.25,
+        "purple_angle": 0.8,
+        "red_angle": 3.3,
+        "green_angle": -1.1,
+        "large_altitude": 3.97,
+        "large_prev_peak": -0.02,
+        "small_altitude": 0.25,
+        "small_prev_peak": 0.23,
+        "close": 46.01,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLV 当日大弦 D/b，close 181.71，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.68%，低点 -0.81%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -12.1° / 慢线 -0.6°，close 46.01 / max(紫,红) 46.40"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 46.01,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 3.8° > 慢线倾角 4.0°，紫/红角 0.8°/3.3°。"
+    },
+    {
+      "symbol": "BX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 115.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "A/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.8,
+        "large_slow": -0.4,
+        "small_fast": 5.7,
+        "small_slow": 2.3,
+        "purple": 114.56,
+        "red": 115.89,
+        "green": 120.67,
+        "purple_angle": 7.2,
+        "red_angle": -2.1,
+        "green_angle": -4.2,
+        "large_altitude": 0.05,
+        "large_prev_peak": -0.02,
+        "small_altitude": -0.11,
+        "small_prev_peak": 0.38,
+        "close": 115.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.16%，低点 -0.18%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 A/d，快线 2.7° / 慢线 3.1°，close 115.26 / max(紫,红) 114.95"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/a，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 115.26,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 0.8° > 慢线倾角 -0.4°，紫/红角 7.2°/-2.1°。"
+    },
+    {
+      "symbol": "CAT",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 584.00",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": 4.2,
+        "large_slow": 0.0,
+        "small_fast": 6.8,
+        "small_slow": 10.3,
+        "purple": 575.7,
+        "red": 581.42,
+        "green": 688.12,
+        "purple_angle": 9.4,
+        "red_angle": 0.9,
+        "green_angle": -9.0,
+        "large_altitude": 0.0,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.48,
+        "small_prev_peak": -0.05,
+        "close": 584.0,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.08%，低点 -0.12%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -0.6° / 慢线 1.5°，close 584.00 / max(紫,红) 585.29"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/a，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 584.0,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 4.2° > 慢线倾角 0.0°，紫/红角 9.4°/0.9°。"
+    },
+    {
+      "symbol": "FCX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 50.77",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.3,
+        "large_slow": -4.0,
+        "small_fast": 4.7,
+        "small_slow": 7.8,
+        "purple": 50.98,
+        "red": 52.89,
+        "green": 60.27,
+        "purple_angle": -4.0,
+        "red_angle": -12.1,
+        "green_angle": -13.3,
+        "large_altitude": 0.36,
+        "large_prev_peak": 1.0,
+        "small_altitude": -0.39,
+        "small_prev_peak": 0.09,
+        "close": 50.77,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.08%，低点 -0.19%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/d，快线 0.0° / 慢线 1.3°，close 50.77 / max(紫,红) 50.99"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 50.77,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 0.3° > 慢线倾角 -4.0°，紫/红角 -4.0°/-12.1°。"
+    },
+    {
+      "symbol": "KLAC",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 139.43",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.4,
+        "large_slow": -0.5,
+        "small_fast": -1.3,
+        "small_slow": 1.4,
+        "purple": 141.56,
+        "red": 144.72,
+        "green": 164.22,
+        "purple_angle": -7.5,
+        "red_angle": -5.8,
+        "green_angle": -6.6,
+        "large_altitude": 0.06,
+        "large_prev_peak": 0.0,
+        "small_altitude": -0.06,
+        "small_prev_peak": -0.01,
+        "close": 139.43,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.device 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 0.89%，低点 -0.04%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 D/c，快线 0.0° / 慢线 -1.0°，close 139.43 / max(紫,红) 140.09"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/，aa=False，matrix_expanding=False，cdc_turn=False，last3=CDA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 139.43,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 0.4° > 慢线倾角 -0.5°，紫/红角 -7.5°/-5.8°。"
+    },
+    {
+      "symbol": "LRCX",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 181.22",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 0.0,
+        "large_slow": -2.2,
+        "small_fast": 2.4,
+        "small_slow": 4.1,
+        "purple": 184.71,
+        "red": 196.84,
+        "green": 245.73,
+        "purple_angle": -8.4,
+        "red_angle": -11.6,
+        "green_angle": -11.7,
+        "large_altitude": 0.31,
+        "large_prev_peak": 0.03,
+        "small_altitude": -0.17,
+        "small_prev_peak": 0.0,
+        "close": 181.22,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "+1 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.device 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": true,
+            "detail": "开盘前15分钟收益 1.12%，低点 -0.02%，positive=True，rebound=True"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 A/d，快线 1.0° / 慢线 0.8°，close 181.22 / max(紫,红) 182.14"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 181.22,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 0.0° > 慢线倾角 -2.2°，紫/红角 -8.4°/-11.6°。"
+    },
+    {
+      "symbol": "ORCL",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 115.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/a",
+        "large_prev": "A/d",
+        "small_prev": "B/a",
+        "large_fast": 4.3,
+        "large_slow": 1.5,
+        "small_fast": -1.5,
+        "small_slow": 8.5,
+        "purple": 115.28,
+        "red": 113.68,
+        "green": 131.5,
+        "purple_angle": -0.1,
+        "red_angle": 2.0,
+        "green_angle": -5.1,
+        "large_altitude": -0.14,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.39,
+        "small_prev_peak": -0.01,
+        "close": 115.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 3,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "+1 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLK 当日大弦 D/c，close 166.30，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.48%，低点 -0.56%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/b，快线 -5.2° / 慢线 -2.5°，close 115.26 / max(紫,红) 116.74"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": true,
+            "detail": "1m Tick：D/c，aa=False，matrix_expanding=False，cdc_turn=True，last3=DCD"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 115.26,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 4.3° > 慢线倾角 1.5°，紫/红角 -0.1°/2.0°。"
+    },
+    {
+      "symbol": "APO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日日线评估结果：WATCH",
+        "当日日线阶段 WATCH；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "A/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 3.0,
+        "large_slow": -0.4,
+        "small_fast": 8.6,
+        "small_slow": 7.0,
+        "purple": 115.46,
+        "red": 116.16,
+        "green": 120.28,
+        "purple_angle": 15.5,
+        "red_angle": 2.3,
+        "green_angle": -3.2,
+        "large_altitude": 0.05,
+        "large_prev_peak": -0.04,
+        "small_altitude": -0.34,
+        "small_prev_peak": 0.31,
+        "close": 116.76,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": "WATCH",
+      "signal_score": 27.1,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.19%，低点 -0.46%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 1.2° / 慢线 3.3°，close 116.76 / max(紫,红) 116.71"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/a，aa=True，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 116.76,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 WATCH，大弦 D/c，快线倾角 3.0° > 慢线倾角 -0.4°，紫/红角 15.5°/2.3°。"
+    },
+    {
+      "symbol": "AEM",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 166.67",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "C/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": -1.6,
+        "large_slow": -1.3,
+        "small_fast": -3.6,
+        "small_slow": 0.0,
+        "purple": 169.25,
+        "red": 171.71,
+        "green": 177.74,
+        "purple_angle": -13.9,
+        "red_angle": -8.5,
+        "green_angle": -4.6,
+        "large_altitude": 0.24,
+        "large_prev_peak": 1.0,
+        "small_altitude": 0.0,
+        "small_prev_peak": 0.5,
+        "close": 166.67,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 166.67,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 C/c，快线倾角 -1.6° > 慢线倾角 -1.3°，紫/红角 -13.9°/-8.5°。"
+    },
+    {
+      "symbol": "BABA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 81.68",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": -1.0,
+        "large_slow": -1.6,
+        "small_fast": -3.9,
+        "small_slow": 3.2,
+        "purple": 84.1,
+        "red": 87.57,
+        "green": 102.75,
+        "purple_angle": -15.6,
+        "red_angle": -11.9,
+        "green_angle": -10.4,
+        "large_altitude": 0.3,
+        "large_prev_peak": -0.01,
+        "small_altitude": -0.16,
+        "small_prev_peak": -0.06,
+        "close": 81.68,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLY 当日大弦 A/a，close 118.42，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.30%，低点 -0.37%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -2.7° / 慢线 -1.0°，close 81.68 / max(紫,红) 83.20"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 81.68,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 -1.0° > 慢线倾角 -1.6°，紫/红角 -15.6°/-11.9°。"
+    },
+    {
+      "symbol": "CRH",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 88.07",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "B/d",
+        "small": "D/c",
+        "large_prev": "B/d",
+        "small_prev": "D/c",
+        "large_fast": -0.8,
+        "large_slow": 0.1,
+        "small_fast": 5.5,
+        "small_slow": -1.2,
+        "purple": 88.06,
+        "red": 89.76,
+        "green": 93.37,
+        "purple_angle": 0.2,
+        "red_angle": -6.3,
+        "green_angle": -4.9,
+        "large_altitude": -0.03,
+        "large_prev_peak": -0.01,
+        "small_altitude": 0.06,
+        "small_prev_peak": 0.12,
+        "close": 88.07,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLI 当日大弦 A/d，close 169.13，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 88.07,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 B/d，快线倾角 -0.8° > 慢线倾角 0.1°，紫/红角 0.2°/-6.3°。"
+    },
+    {
+      "symbol": "GLW",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 105.91",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "B/d",
+        "large_fast": 1.2,
+        "large_slow": -0.4,
+        "small_fast": -0.3,
+        "small_slow": 3.1,
+        "purple": 107.32,
+        "red": 110.15,
+        "green": 131.13,
+        "purple_angle": -5.3,
+        "red_angle": -4.9,
+        "green_angle": -7.1,
+        "large_altitude": 0.03,
+        "large_prev_peak": 0.5,
+        "small_altitude": -0.11,
+        "small_prev_peak": -0.01,
+        "close": 105.91,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLK 当日大弦 D/c，close 166.30，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.14%，低点 -0.32%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 C/c，快线 -1.0° / 慢线 -0.8°，close 105.91 / max(紫,红) 106.60"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：B/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=BAB"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 105.91,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 1.2° > 慢线倾角 -0.4°，紫/红角 -5.3°/-4.9°。"
+    },
+    {
+      "symbol": "KKR",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 93.26",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "A/d",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 2.2,
+        "large_slow": 0.1,
+        "small_fast": 5.2,
+        "small_slow": 6.5,
+        "purple": 92.47,
+        "red": 92.7,
+        "green": 96.1,
+        "purple_angle": 9.7,
+        "red_angle": 2.1,
+        "green_angle": -2.6,
+        "large_altitude": -0.01,
+        "large_prev_peak": -0.03,
+        "small_altitude": -0.39,
+        "small_prev_peak": 0.14,
+        "close": 93.26,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLF 当日大弦 D/b，close 55.97，sector_D_end=False"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.11%，低点 -0.33%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 -0.8° / 慢线 2.7°，close 93.26 / max(紫,红) 93.37"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": true,
+      "price": 93.26,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 A/d，快线倾角 2.2° > 慢线倾角 0.1°，紫/红角 9.7°/2.1°。"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 140.11",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 2.5,
+        "large_slow": -6.1,
+        "small_fast": 12.1,
+        "small_slow": 15.3,
+        "purple": 138.29,
+        "red": 146.92,
+        "green": 181.86,
+        "purple_angle": 9.6,
+        "red_angle": -11.1,
+        "green_angle": -16.3,
+        "large_altitude": 0.47,
+        "large_prev_peak": 0.35,
+        "small_altitude": -0.7,
+        "small_prev_peak": -0.04,
+        "close": 140.11,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 5,
+        "coverage": "5/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "0 open15",
+          "0 one_h_aa",
+          "0 tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 semi.chip 当日大弦 D/c，close 139.97，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": false,
+            "detail": "开盘前15分钟收益 -0.06%，低点 -0.35%，positive=False，rebound=False"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": false,
+            "detail": "1h 最后可用 bar：2026-12-29，大弦 B/a，快线 0.4° / 慢线 2.7°，close 140.11 / max(紫,红) 140.29"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": false,
+            "detail": "1m Tick：A/d，aa=False，matrix_expanding=False，cdc_turn=False，last3=ABA"
+          }
+        ],
+        "missing": []
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 140.11,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 2.5° > 慢线倾角 -6.1°，紫/红角 9.6°/-11.1°。"
+    },
+    {
+      "symbol": "RIO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 77.53",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": 1.8,
+        "large_slow": -0.8,
+        "small_fast": 2.6,
+        "small_slow": 5.9,
+        "purple": 77.67,
+        "red": 78.85,
+        "green": 86.77,
+        "purple_angle": -2.3,
+        "red_angle": -6.6,
+        "green_angle": -11.2,
+        "large_altitude": 0.11,
+        "large_prev_peak": 0.82,
+        "small_altitude": -0.33,
+        "small_prev_peak": -0.08,
+        "close": 77.53,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 77.53,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 1.8° > 慢线倾角 -0.8°，紫/红角 -2.3°/-6.6°。"
+    },
+    {
+      "symbol": "SCCO",
+      "side": "BUY",
+      "target_weight_pct": 2.0,
+      "rule": "cycle_t1",
+      "rule_name": "周期 sleeve 新开首笔",
+      "rule_standard": [
+        "仅从周期候选池开仓；该池要求行业市值排名前 3、当前 2 年回撤 ≤ -30%、距 52 周低点 ≤ 25%。",
+        "首笔目标 2.0%；周期 sleeve 目标权重合计 ≤ 60%，总目标权重 ≤ 99%，单票上限 10%。",
+        "周期候选优先级：行业龙头排名升序、市值降序、symbol 升序；同日事件 sleeve 新开/加仓标的不重复。"
+      ],
+      "observed_conditions": [
+        "当日收盘 140.91",
+        "当日日线阶段 N/A；周期 sleeve 当前 28 只 / 权重 62.29%；首笔目标 2.00%。"
+      ],
+      "indicators": {
+        "large": "D/c",
+        "small": "B/d",
+        "large_prev": "D/c",
+        "small_prev": "A/d",
+        "large_fast": -0.5,
+        "large_slow": -3.9,
+        "small_fast": 4.1,
+        "small_slow": 6.7,
+        "purple": 142.1,
+        "red": 148.48,
+        "green": 169.12,
+        "purple_angle": -8.9,
+        "red_angle": -17.2,
+        "green_angle": -15.7,
+        "large_altitude": 0.44,
+        "large_prev_peak": 0.03,
+        "small_altitude": -0.39,
+        "small_prev_peak": -0.03,
+        "close": 140.91,
+        "nq": "D/c"
+      },
+      "decision": "买入",
+      "decision_detail": "Cycle 新开仓",
+      "signal_stage": null,
+      "signal_score": 0.0,
+      "strict": {
+        "score": 2,
+        "max_score": 2,
+        "coverage": "2/5",
+        "status": "WATCH",
+        "affects_orders": false,
+        "flags": [
+          "+1 sector",
+          "+1 night_kr",
+          "— open15",
+          "— one_h_aa",
+          "— tick"
+        ],
+        "components": [
+          {
+            "key": "sector",
+            "label": "板块非 C / 非 D 末端",
+            "passed": true,
+            "detail": "板块 XLB 当日大弦 D/c，close 49.98，sector_D_end=True"
+          },
+          {
+            "key": "night_kr",
+            "label": "夜盘/韩股不拖累",
+            "passed": true,
+            "detail": "NQ 夜盘/盘前 -0.28%，KOSPI 1.59%，韩国半导体 2.06%"
+          },
+          {
+            "key": "open15",
+            "label": "开盘15分钟 positive/rebound",
+            "passed": null,
+            "detail": "无15m数据"
+          },
+          {
+            "key": "one_h_aa",
+            "label": "1h 严格 A/a",
+            "passed": null,
+            "detail": "无1h数据"
+          },
+          {
+            "key": "tick",
+            "label": "Tick AA + 矩阵Tick + CDC",
+            "passed": null,
+            "detail": "无1m/Tick数据"
+          }
+        ],
+        "missing": [
+          "open15",
+          "one_h_aa",
+          "tick"
+        ]
+      },
+      "signal_only": true,
+      "held": false,
+      "price": 140.91,
+      "role": "Cycle 观察",
+      "display_decision": "观察",
+      "is_order": false,
+      "selection_reason": "周期池入选：行业市值前3、2年回撤≤-30%、距52周低点≤25%；阶段 —，大弦 D/c，快线倾角 -0.5° > 慢线倾角 -3.9°，紫/红角 -8.9°/-17.2°。"
+    }
+  ],
+  "overview": {
+    "as_of": "2026-12-29",
+    "scope": "today_decision_symbols",
+    "sort": "score_desc",
+    "positions": []
+  },
+  "portfolio_at_signal_close": {
+    "positions": [
+      {
+        "symbol": "NFLX",
+        "sleeve": "cycle",
+        "weight_pct": 5.5255
+      },
+      {
+        "symbol": "BSX",
+        "sleeve": "cycle",
+        "weight_pct": 5.2354
+      },
+      {
+        "symbol": "IBM",
+        "sleeve": "event",
+        "weight_pct": 5.0685
+      },
+      {
+        "symbol": "PANW",
+        "sleeve": "event",
+        "weight_pct": 5.0628
+      },
+      {
+        "symbol": "ABNB",
+        "sleeve": "cycle",
+        "weight_pct": 4.69
+      },
+      {
+        "symbol": "MPWR",
+        "sleeve": "event",
+        "weight_pct": 4.6182
+      },
+      {
+        "symbol": "FTNT",
+        "sleeve": "cycle",
+        "weight_pct": 4.4246
+      },
+      {
+        "symbol": "UPS",
+        "sleeve": "cycle",
+        "weight_pct": 3.9923
+      },
+      {
+        "symbol": "SLB",
+        "sleeve": "cycle",
+        "weight_pct": 3.9603
+      },
+      {
+        "symbol": "NKE",
+        "sleeve": "cycle",
+        "weight_pct": 3.8893
+      },
+      {
+        "symbol": "AJG",
+        "sleeve": "cycle",
+        "weight_pct": 3.0716
+      },
+      {
+        "symbol": "CSCO",
+        "sleeve": "event",
+        "weight_pct": 2.7969
+      },
+      {
+        "symbol": "APP",
+        "sleeve": "event",
+        "weight_pct": 2.6766
+      },
+      {
+        "symbol": "ANET",
+        "sleeve": "event",
+        "weight_pct": 2.6193
+      },
+      {
+        "symbol": "AVGO",
+        "sleeve": "event",
+        "weight_pct": 2.592
+      },
+      {
+        "symbol": "ASML",
+        "sleeve": "cycle",
+        "weight_pct": 2.5322
+      },
+      {
+        "symbol": "V",
+        "sleeve": "event",
+        "weight_pct": 2.5153
+      },
+      {
+        "symbol": "PLTR",
+        "sleeve": "event",
+        "weight_pct": 2.5019
+      },
+      {
+        "symbol": "MA",
+        "sleeve": "event",
+        "weight_pct": 2.4905
+      },
+      {
+        "symbol": "META",
+        "sleeve": "event",
+        "weight_pct": 2.4859
+      },
+      {
+        "symbol": "BX",
+        "sleeve": "cycle",
+        "weight_pct": 2.3506
+      },
+      {
+        "symbol": "SPOT",
+        "sleeve": "cycle",
+        "weight_pct": 2.1798
+      },
+      {
+        "symbol": "KKR",
+        "sleeve": "cycle",
+        "weight_pct": 2.1655
+      },
+      {
+        "symbol": "SPGI",
+        "sleeve": "cycle",
+        "weight_pct": 1.7963
+      },
+      {
+        "symbol": "ISRG",
+        "sleeve": "cycle",
+        "weight_pct": 1.5075
+      },
+      {
+        "symbol": "HD",
+        "sleeve": "cycle",
+        "weight_pct": 1.4367
+      },
+      {
+        "symbol": "ADP",
+        "sleeve": "cycle",
+        "weight_pct": 1.3609
+      },
+      {
+        "symbol": "COP",
+        "sleeve": "cycle",
+        "weight_pct": 1.3504
+      },
+      {
+        "symbol": "UNH",
+        "sleeve": "cycle",
+        "weight_pct": 1.1549
+      },
+      {
+        "symbol": "APD",
+        "sleeve": "cycle",
+        "weight_pct": 1.0855
+      },
+      {
+        "symbol": "AMT",
+        "sleeve": "cycle",
+        "weight_pct": 1.0762
+      },
+      {
+        "symbol": "PGR",
+        "sleeve": "cycle",
+        "weight_pct": 1.0487
+      },
+      {
+        "symbol": "MDLZ",
+        "sleeve": "cycle",
+        "weight_pct": 1.0278
+      },
+      {
+        "symbol": "APO",
+        "sleeve": "cycle",
+        "weight_pct": 1.0273
+      },
+      {
+        "symbol": "ELV",
+        "sleeve": "cycle",
+        "weight_pct": 1.0143
+      },
+      {
+        "symbol": "QCOM",
+        "sleeve": "cycle",
+        "weight_pct": 0.9854
+      },
+      {
+        "symbol": "CMCSA",
+        "sleeve": "cycle",
+        "weight_pct": 0.9143
+      },
+      {
+        "symbol": "TMUS",
+        "sleeve": "cycle",
+        "weight_pct": 0.8188
+      },
+      {
+        "symbol": "ORCL",
+        "sleeve": "cycle",
+        "weight_pct": 0.6719
+      }
+    ],
+    "total_invested_weight_pct": 97.7219,
+    "cash_weight_pct": 2.2781,
+    "cycle_weight_pct": 62.2939,
+    "event_weight_pct": 35.4279,
+    "position_count": 39
+  },
+  "post_execution_reference": null,
+  "strategy_config": {
+    "fee_bps": 10.0,
+    "gate_mode": "dc30",
+    "cycle_sleeve": 0.6,
+    "cycle_max_positions": 0,
+    "event_sleeve": 1.0,
+    "event_max_positions": 0,
+    "single_cap": 0.1,
+    "cycle_dd": -0.3,
+    "cycle_near_low": 0.25,
+    "cycle_leader_top": 3,
+    "cycle_tranche": 0.02,
+    "event_initial": 0.025,
+    "event_full": 0.05,
+    "event_add_mode": "confirmed",
+    "event_exit_on_stage": false,
+    "event_exit_mode": "baseline",
+    "event_dc_mode": "watch",
+    "cycle_event_add": true,
+    "cycle_trims": true,
+    "pit_market_cap": true,
+    "pit_membership": true,
+    "use_splits": true,
+    "use_labels": true,
+    "use_delisted": true,
+    "confirmation_1h": "off"
+  },
+  "strict_layer": {
+    "enabled": true,
+    "affects_orders": false,
+    "max_score": 5,
+    "components": [
+      "sector",
+      "night_kr",
+      "open15",
+      "one_h_aa",
+      "tick"
+    ],
+    "note": "仅观察/排序，不参与主策略下单；缺失数据不计分，coverage 显示可用层数。"
+  },
+  "provenance": {
+    "generator": "work/v57-demo/build_demo_signal.py",
+    "simulator": "work/v56-cycle-event/simulate_v56.py",
+    "research_only": true,
+    "live_data_refresh": true,
+    "live_diag": {
+      "new_days": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "updated_panels": 320,
+      "requested": 320,
+      "errors": [],
+      "error_count": 0
+    }
+  }
+}
