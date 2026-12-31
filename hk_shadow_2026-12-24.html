@@ -20,7 +20,7 @@ table{width:100%;border-collapse:collapse;margin-top:8px} th,td{padding:8px 9px;
 <div style="text-align:right;flex-shrink:0">
 <div style="margin-bottom:10px"><label for="marketSelect" style="font-size:18px;font-weight:700;color:#0f172a">市场筛选：</label><select id="marketSelect" style="font-size:20px;font-weight:700;padding:8px 14px;min-width:150px;margin-top:6px;border:2px solid #cbd5e1;border-radius:10px;background:#fff" onchange="location.href='latest.html?market='+this.value"><option value="us">美股</option><option value="hk" selected>港股</option><option value="a">A股</option></select></div>
 <label for="hkDateSelect" style="font-size:20px;font-weight:700;color:#0f172a">信号日筛选：</label>
-<select id="hkDateSelect" style="font-size:22px;font-weight:700;padding:10px 16px;min-width:190px;margin-top:8px;border:2px solid #cbd5e1;border-radius:10px;background:#fff" onchange="if(this.value) location.href='hk_shadow_'+this.value+'.html'"><option value="2026-12-30">2026-12-30</option><option value="2026-12-29">2026-12-29</option><option value="2026-12-28">2026-12-28</option><option value="2026-12-24" selected>2026-12-24</option></select>
+<select id="hkDateSelect" style="font-size:22px;font-weight:700;padding:10px 16px;min-width:190px;margin-top:8px;border:2px solid #cbd5e1;border-radius:10px;background:#fff" onchange="if(this.value) location.href='hk_shadow_'+this.value+'.html'"><option value="2026-12-31">2026-12-31</option><option value="2026-12-30">2026-12-30</option><option value="2026-12-29">2026-12-29</option><option value="2026-12-28">2026-12-28</option><option value="2026-12-24" selected>2026-12-24</option></select>
 </div></div>
 <div class="card summary"><h2>一句话结论</h2><p>目标总仓位 <b>48.58%</b>，现金 <b>51.42%</b>，目标持仓 <b>25</b> 只。 当前为港股 PIT V2.4 影子盘，按 0.5 倍目标仓位记录；不接券商，不替代 V5.7 每日通报。 当前是初始影子盘，暂无次日订单。 观察候选 15 只，仅观察，不直接下单。</p></div>
 
@@ -50,7 +50,7 @@ table{width:100%;border-collapse:collapse;margin-top:8px} th,td{padding:8px 9px;
 <li><b>阶段</b>：CONFIRMED=确认，EARLY=早期，WATCH=观察，DC=观察级 D/c（watch）；“—”表示不满足 Event 入场阶段，不等于没有 Cycle 信号。</li>
 <li><b>研究属性</b>：港股 PIT V2.3 来自历史回测，含 PIT 成分重建和退市样本；全样本 Sharpe 不代表未来。</li>
 </ul></div>
-<script>window.HK_DATES = ["2026-12-30", "2026-12-29", "2026-12-28", "2026-12-24"];</script>
+<script>window.HK_DATES = ["2026-12-31", "2026-12-30", "2026-12-29", "2026-12-28", "2026-12-24"];</script>
 <script src="hk_dates.js"></script>
 <script>
 (function() {
